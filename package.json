@@ -1,0 +1,27 @@
+{
+  "name": "ignite-our-app",
+  "version": "1.0.0",
+  "description": "",
+  "homepage": "https://github.com/classy0770/Namaste-React#readme",
+  "bugs": {
+    "url": "https://github.com/classy0770/Namaste-React/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/classy0770/Namaste-React.git"
+  },
+  "license": "ISC",
+  "author": "",
+  "type": "commonjs",
+  "scripts": {
+    "start": "parcel index.html",
+    "test": "jest"
+  },
+  "dependencies": {
+    "react": "^19.2.7",
+    "react-dom": "^19.2.7"
+  },
+  "devDependencies": {
+    "parcel": "^2.16.4"
+  }
+}
